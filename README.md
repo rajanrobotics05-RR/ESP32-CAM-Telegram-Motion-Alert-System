@@ -157,5 +157,7 @@ License
 This project is provided for educational and demonstration purposes. You may adapt it for learning and non-commercial projects with appropriate attribution.
 
 ---
+![ESP32-CAM Telegram Motion Alert - Rajan Robotics](ESP32_CAM_Telegram_Motion_Alert.png)
+---
 
 Rajan Robotics – Vision to Reality
